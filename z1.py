@@ -1,0 +1,7 @@
+no1 = int(input("enter a number1"))
+no2 = int(input("enter a number2"))
+print("the anwser is",no1+no2)
+print("the anwser is",no1-no2)
+print("the anwser is",no1*no2)
+print("the anwser is",no1/no2)
+print(no1,"+",no2,"=",no1+no2)
